@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Riccardo’s Carpet Cleaning Ltd | Carpet Cleaning Edmonton, AB</title>
+<meta name="description" content="Family owned and operated carpet cleaning in Edmonton, AB and surrounding areas, with over 15 years of experience. Call 825-777-6072 for a free estimate.">
+<link rel="icon" href="images/logo-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0A1A4F;
+  --blue:#1546C7;
+  --blue-2:#2A62E6;
+  --steam:#5FA2F2;
+  --mist:#EEF3FC;
+  --paper:#FFFFFF;
+  --gold:#C8922A;
+  --line:#D5E0F5;
+  --text:#24325E;
+  --font:"Archivo", "Helvetica Neue", Arial, sans-serif;
+  --wrap:1240px;
+  --lane:repeating-linear-gradient(90deg, rgba(255,255,255,.035) 0 46px, transparent 46px 92px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);color:var(--text);background:var(--paper);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;padding-bottom:env(safe-area-inset-bottom,0px)}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--steam);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:var(--font);color:var(--ink);margin:0;font-stretch:112%;letter-spacing:-.015em}
+h2{font-size:clamp(2.1rem,4.4vw,3.6rem);font-weight:800;line-height:1}
+p{margin:0}
+
+/* ---------- strip ---------- */
+.strip{position:relative;overflow:hidden;background:#0F3FB8 url(images/blue-smoke-strip.webp) center/cover;color:#fff;height:44px;display:flex;align-items:center}
+.strip::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,26,79,.55),rgba(10,26,79,.1) 30%,rgba(10,26,79,.1) 70%,rgba(10,26,79,.55))}
+.marquee{display:flex;gap:56px;white-space:nowrap;animation:roll 36s linear infinite;font-weight:600;font-size:.92rem;letter-spacing:.01em;position:relative;z-index:1}
+.marquee a{text-decoration:none;display:inline-flex;align-items:center;gap:56px}
+.marquee svg{width:16px;height:16px;flex:none;opacity:.8}
+@keyframes roll{to{transform:translateX(-50%)}}
+
+/* ---------- nav ---------- */
+.nav{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:28px;height:84px}
+.brand img{height:52px;width:auto}
+.links{display:flex;gap:4px;margin-left:auto;list-style:none;padding:0;margin-top:0;margin-bottom:0}
+.links a{display:block;padding:10px 14px;text-decoration:none;font-weight:600;font-size:.96rem;color:var(--ink);border-radius:10px;transition:background .2s}
+.links a:hover{background:var(--mist)}
+.links a[aria-current]{color:var(--blue)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;border-radius:999px;padding:15px 26px;font-size:1rem;transition:transform .2s, background .2s, box-shadow .2s;font-stretch:105%}
+.btn svg{width:18px;height:18px}
+.btn-blue{background:var(--blue);color:#fff;box-shadow:0 10px 24px -12px rgba(21,70,199,.8)}
+.btn-blue:hover{background:#0F3AAE;transform:translateY(-2px)}
+.btn-line{border:2px solid var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:#fff}
+.btn-white{background:#fff;color:var(--ink)}
+.btn-white:hover{transform:translateY(-2px)}
+.nav .btn{padding:12px 20px}
+.burger{display:none;margin-left:auto;background:none;border:0;width:46px;height:46px;border-radius:12px;cursor:pointer}
+.burger span{display:block;width:22px;height:2px;background:var(--ink);margin:5px auto;transition:.25s}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:var(--mist);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0 0 0 52%;background:repeating-linear-gradient(90deg,rgba(21,70,199,.035) 0 56px,transparent 56px 112px)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.12fr .88fr;grid-template-areas:"txt frame" "pil frame";column-gap:56px;row-gap:0;align-items:center;padding-top:72px;padding-bottom:96px}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-weight:600;color:var(--blue);font-size:1rem;margin-bottom:22px}
+.kicker i{display:inline-flex;gap:3px}
+.kicker i b{width:5px;height:18px;border-radius:2px;background:var(--blue)}
+.kicker i b:nth-child(2){background:var(--steam)}
+.hero h1{font-size:clamp(3.1rem,7.2vw,6.4rem);line-height:.9;font-weight:850;font-stretch:118%;letter-spacing:-.03em}
+.hero h1 span{display:block}
+.hero h1 .l2{color:var(--blue)}
+.hero .lead{font-size:clamp(1.08rem,1.5vw,1.25rem);max-width:33ch;margin-top:26px;color:var(--text)}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.hero-txt{grid-area:txt;align-self:end}.frame{grid-area:frame}.pillars{grid-area:pil;align-self:start;display:grid;grid-template-columns:repeat(3,1fr);margin-top:56px;border-top:2px solid var(--ink)}
+.pillar{padding:20px 20px 0 0}
+.pillar + .pillar{padding-left:20px;border-left:1px solid var(--line)}
+.pillar svg{width:30px;height:30px;color:var(--blue);margin-bottom:10px}
+.pillar h3{font-size:1.08rem;font-weight:750;font-stretch:108%}
+.pillar p{font-size:.95rem;margin-top:4px;line-height:1.5}
+
+.frame{position:relative;justify-self:end;width:min(100%,470px)}
+.photo{position:relative;border-radius:220px 220px 28px 28px;overflow:hidden;aspect-ratio:450/510;box-shadow:0 40px 60px -40px rgba(10,26,79,.55)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.dirt{position:absolute;inset:0;display:flex}
+.dirt span{flex:1;height:100%;align-self:flex-end;background:rgba(112,88,52,.42);mix-blend-mode:multiply;position:relative;animation:pass 1.05s cubic-bezier(.7,0,.25,1) forwards}
+.dirt span::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:#fff;box-shadow:0 0 14px 4px rgba(255,255,255,.75);mix-blend-mode:normal}
+.dirt span:nth-child(1){animation-delay:.5s}.dirt span:nth-child(2){animation-delay:.7s}.dirt span:nth-child(3){animation-delay:.9s}.dirt span:nth-child(4){animation-delay:1.1s}.dirt span:nth-child(5){animation-delay:1.3s}.dirt span:nth-child(6){animation-delay:1.5s}
+@keyframes pass{0%{height:100%}92%{opacity:1}100%{height:0;opacity:0}}
+.lanes-bar{display:flex;height:14px;margin-top:14px;border-radius:7px;overflow:hidden}
+.lanes-bar b{flex:1;background:var(--blue)}
+.lanes-bar b:nth-child(even){background:var(--steam)}
+.sticker{position:absolute;left:-46px;bottom:64px;width:150px;height:150px;border-radius:50%;background:var(--gold);color:#fff;display:grid;place-items:center;text-align:center;transform:rotate(-12deg);box-shadow:0 18px 30px -16px rgba(120,80,10,.7);text-decoration:none;transition:transform .35s}
+.sticker::before{content:"";position:absolute;inset:7px;border-radius:50%;border:1.5px dashed rgba(255,255,255,.7)}
+.sticker:hover{transform:rotate(0) scale(1.04)}
+.sticker strong{display:block;font-size:2.5rem;line-height:.9;font-weight:900;font-stretch:120%}
+.sticker small{display:block;font-size:.78rem;font-weight:700;line-height:1.2;margin-top:4px;padding:0 18px}
+.years{position:absolute;right:-14px;top:38px;background:var(--ink);color:#fff;border-radius:16px;padding:14px 18px;line-height:1.15;box-shadow:0 18px 30px -18px rgba(10,26,79,.8)}
+.years strong{display:block;font-size:1.9rem;font-weight:850;font-stretch:120%}
+.years span{font-size:.82rem;opacity:.85}
+
+/* ---------- services ---------- */
+.services{padding:120px 0 110px}
+.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:56px}
+.sec-head p{max-width:46ch;font-size:1.08rem}
+.sec-head .more{display:inline-block;margin-top:16px;font-weight:700;color:var(--blue);text-decoration-thickness:2px;text-underline-offset:5px}
+.book{display:grid;grid-template-columns:repeat(4,1fr);gap:26px 22px}
+.swatch{position:relative;background:#fff;border-radius:6px 6px 18px 18px;border:1px solid var(--line);transition:transform .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s}
+.swatch:hover{transform:translateY(-6px) rotate(-.6deg);box-shadow:0 26px 40px -28px rgba(10,26,79,.55)}
+.swatch .tex{position:relative;aspect-ratio:4/3;margin:10px 10px 0;border-radius:3px;overflow:hidden;background:var(--blue)}
+.swatch .tex::after{content:"";position:absolute;inset:7px;border:1.5px dashed rgba(255,255,255,.65);border-radius:2px;pointer-events:none}
+.swatch .tex img{width:100%;height:100%;object-fit:cover}
+.swatch .hole{position:absolute;top:20px;left:20px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:inset 0 2px 3px rgba(0,0,0,.35);z-index:2}
+.swatch .ico{position:absolute;inset:0;display:grid;place-items:center;color:rgba(255,255,255,.92)}
+.swatch .ico svg{width:58px;height:58px}
+.swatch .body{padding:18px 18px 22px}
+.swatch h3{font-size:1.14rem;font-weight:780;line-height:1.15;font-stretch:108%}
+.swatch p{font-size:.93rem;line-height:1.5;margin-top:8px;color:#3B4876}
+.swatch .tex.t-stain{background:radial-gradient(circle at 30% 35%,#2A62E6 0 18%,transparent 19%),radial-gradient(circle at 72% 64%,#5FA2F2 0 12%,transparent 13%),repeating-linear-gradient(45deg,#1546C7 0 6px,#1A4FD3 6px 12px)}
+.swatch .tex.t-uph{background:repeating-linear-gradient(0deg,rgba(255,255,255,.08) 0 3px,transparent 3px 9px),repeating-linear-gradient(90deg,#0F3AAE 0 3px,#1546C7 3px 9px)}
+.swatch .tex.t-pet{background:radial-gradient(circle,rgba(255,255,255,.14) 2px,transparent 3px) 0 0/16px 16px,#2A62E6}
+.swatch .tex.t-odor{background:repeating-radial-gradient(circle at 50% 120%,#1546C7 0 14px,#2A62E6 14px 28px)}
+.swatch .tex.t-com{background:linear-gradient(90deg,#0A1A4F 0 50%,#132A6E 50%) 0 0/40px 40px,linear-gradient(#0A1A4F 0 50%,#132A6E 50%) 0 0/40px 40px;background-blend-mode:difference;background-color:#0F2A7A}
+.swatch .tex.t-other{background:repeating-linear-gradient(-45deg,#1546C7 0 22px,#5FA2F2 22px 26px,#1546C7 26px 48px)}
+
+/* ---------- why ---------- */
+.why{background:var(--ink);color:#DCE6FB;position:relative;overflow:hidden}
+.why::before{content:"";position:absolute;inset:0;background:var(--lane)}
+.why .wrap{position:relative;display:grid;grid-template-columns:.92fr 1.08fr;gap:64px;padding-top:110px;padding-bottom:110px;align-items:center}
+.rug{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5}
+.rug img{width:100%;height:100%;object-fit:cover;object-position:62% 50%}
+.rug figcaption{position:absolute;left:18px;bottom:18px;right:18px;background:rgba(10,26,79,.78);backdrop-filter:blur(6px);color:#fff;border-radius:14px;padding:14px 18px;font-weight:600;font-size:.95rem}
+.why h2{color:#fff}
+.why .intro{margin-top:16px;font-size:1.08rem;max-width:40ch}
+.lanelist{list-style:none;padding:0;margin:36px 0 36px;counter-reset:none}
+.lanelist li{position:relative;display:flex;align-items:center;gap:16px;padding:17px 20px;font-size:1.12rem;font-weight:600;color:#fff;overflow:hidden;border-radius:12px}
+.lanelist li:nth-child(odd){background:rgba(95,162,242,.10)}
+.lanelist li svg{flex:none;width:26px;height:26px;color:var(--steam)}
+.lanelist li::after{content:"";position:absolute;top:0;bottom:0;width:120px;left:-140px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.18),transparent)}
+.why.seen .lanelist li::after{animation:sheen 1.4s ease forwards}
+.why.seen .lanelist li:nth-child(2)::after{animation-delay:.12s}.why.seen .lanelist li:nth-child(3)::after{animation-delay:.24s}.why.seen .lanelist li:nth-child(4)::after{animation-delay:.36s}.why.seen .lanelist li:nth-child(5)::after{animation-delay:.48s}.why.seen .lanelist li:nth-child(6)::after{animation-delay:.6s}
+@keyframes sheen{to{left:110%}}
+
+/* ---------- promise ---------- */
+.promise{padding:100px 0;background:var(--mist)}
+.promise h2{max-width:16ch}
+.prom-grid{display:grid;grid-template-columns:repeat(4,1fr);margin-top:48px}
+.prom{padding:26px 26px 6px 0;border-top:6px solid var(--blue)}
+.prom:nth-child(even){border-top-color:var(--steam)}
+.prom + .prom{padding-left:26px}
+.prom h3{font-size:1.2rem;font-weight:780}
+.prom p{margin-top:10px;font-size:.98rem}
+
+/* ---------- offer ---------- */
+.offer{padding:110px 0}
+.offer .wrap{display:grid;grid-template-columns:1.3fr .7fr;gap:60px;align-items:center}
+.offer-card{position:relative;border-radius:32px;padding:56px 56px 52px;background:var(--blue);color:#fff;overflow:hidden}
+.offer-card::before{content:"";position:absolute;inset:0;background:var(--lane)}
+.offer-card > *{position:relative}
+.offer-card h2{color:#fff;font-size:clamp(2.4rem,5.4vw,4.6rem);font-stretch:120%;line-height:.92}
+.offer-card p{margin-top:18px;font-size:1.12rem;max-width:36ch;color:#E3ECFF}
+.offer-card .btn{margin-top:30px}
+.badge{text-align:center}
+.badge img{width:min(100%,300px);margin:0 auto;border-radius:50%;padding:12px;background:conic-gradient(from 200deg,#8A5A12,#F3C766,#C8922A,#FFE3A0,#9A6516,#E9B44C,#8A5A12);filter:drop-shadow(0 24px 30px rgba(120,80,10,.35));animation:float 6s ease-in-out infinite}
+.badge p{margin-top:18px;font-weight:600;color:var(--ink);max-width:24ch;margin-left:auto;margin-right:auto}
+@keyframes float{50%{transform:translateY(-10px) rotate(2deg)}}
+
+/* ---------- call ---------- */
+.call{position:relative;overflow:hidden;color:#fff;background:#0B2C8F;text-align:center}
+.call .bg{position:absolute;inset:-40px;background:url(images/blue-smoke-strip.webp) center/cover;filter:blur(14px) saturate(1.2);transform:scale(1.15);opacity:.9}
+.call::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(10,26,79,.15),rgba(10,26,79,.7))}
+.call .wrap{position:relative;z-index:1;padding-top:110px;padding-bottom:110px}
+.call h2{color:#fff;font-size:clamp(1.5rem,2.6vw,2.1rem);font-stretch:110%}
+.bignum{display:inline-block;margin-top:14px;font-size:clamp(3rem,10vw,8.4rem);font-weight:900;font-stretch:125%;letter-spacing:-.04em;line-height:1;text-decoration:none;color:#fff;transition:color .25s}
+.bignum:hover{color:#BFD8FF}
+.call .meta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 34px;margin-top:30px;font-size:1.05rem}
+.call .meta a,.call .meta span{display:inline-flex;align-items:center;gap:10px;text-decoration:none}
+.call .meta svg{width:20px;height:20px;opacity:.85}
+.wisps{position:absolute;inset:0;z-index:0;pointer-events:none}
+.wisps path{fill:none;stroke:rgba(255,255,255,.22);stroke-width:2;stroke-linecap:round;stroke-dasharray:6 14;animation:drift 9s linear infinite}
+@keyframes drift{to{stroke-dashoffset:-200}}
+
+/* ---------- footer ---------- */
+footer{background:var(--ink);color:#B9C8EC;font-size:.96rem}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;padding-top:80px;padding-bottom:56px}
+.foot img{height:54px;width:auto}
+.foot p{margin-top:18px;max-width:34ch}
+.foot h4{color:#fff;font-size:1rem;margin:6px 0 16px;font-stretch:110%}
+.foot ul{list-style:none;padding:0;margin:0;display:grid;gap:9px}
+.foot a{text-decoration:none}
+.foot a:hover{color:#fff}
+.social{display:flex;gap:10px;margin-top:22px}
+.social a{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.07);transition:background .2s}
+.social a:hover{background:var(--blue)}
+.social svg{width:19px;height:19px;color:#fff}
+.legal{border-top:1px solid rgba(255,255,255,.1)}
+.legal .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-top:22px;padding-bottom:26px;font-size:.88rem}
+.legal a{color:#fff;font-weight:600}
+.mbar{display:none}
+
+/* ---------- reveal ---------- */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+.hero-in{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero-in.d2{animation-delay:.12s}.hero-in.d3{animation-delay:.24s}.hero-in.d4{animation-delay:.36s}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}}
+
+/* ---------- responsive ---------- */
+@media (max-width:1080px){
+  .book{grid-template-columns:repeat(2,1fr)}
+  .prom-grid{grid-template-columns:repeat(2,1fr);gap:28px 0}
+  .prom:nth-child(3){padding-left:0}
+  .foot{grid-template-columns:1fr 1fr}
+}
+@media (max-width:960px){
+  .links,.nav .btn{display:none}
+  .burger{display:block}
+  .nav.open .links{display:flex;flex-direction:column;position:absolute;top:84px;left:0;right:0;background:#fff;padding:12px 20px 20px;border-bottom:1px solid var(--line)}
+  .hero .wrap{grid-template-columns:1fr;grid-template-areas:"txt" "frame" "pil";row-gap:44px}
+  .pillars{margin-top:0}
+  .why .wrap,.offer .wrap,.sec-head{grid-template-columns:1fr}
+  .hero::before{inset:55% 0 0 0}
+  .frame{justify-self:center}
+  .sticker{left:-8px}
+  .years{right:-6px}
+  .rug{aspect-ratio:16/11}
+}
+@media (max-width:640px){
+  .wrap{padding:0 20px}
+  .nav .wrap{height:72px}
+  .nav.open .links{top:72px}
+  .brand img{height:42px}
+  .hero .wrap{padding-top:44px;padding-bottom:72px;gap:44px}
+  .pillars{grid-template-columns:1fr}
+  .pillar,.pillar + .pillar{padding:18px 0;border-left:0;border-bottom:1px solid var(--line)}
+  .book,.prom-grid{grid-template-columns:1fr}
+  .prom,.prom + .prom{padding-left:0}
+  .sticker{width:124px;height:124px;bottom:30px}
+  .sticker strong{font-size:2rem}
+  .offer-card{padding:40px 28px}
+  .foot{grid-template-columns:1fr}
+  .services,.offer{padding:80px 0}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(255,255,255,.96);border-top:1px solid var(--line)}
+  .mbar a{justify-content:center;padding:13px 10px}
+  body{padding-bottom:76px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .dirt{display:none}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<div class="strip" aria-label="Call us for a free estimate 825-777-6072">
+  <div class="marquee" aria-hidden="true">
+    <a href="tel:+18257776072" tabindex="-1">Call us for a free estimate 825-777-6072 <svg viewBox="0 0 16 16"><path d="M8 0l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="currentColor"/></svg> Call us for a free estimate 825-777-6072 <svg viewBox="0 0 16 16"><path d="M8 0l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="currentColor"/></svg> Call us for a free estimate 825-777-6072 <svg viewBox="0 0 16 16"><path d="M8 0l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="currentColor"/></svg> Call us for a free estimate 825-777-6072 <svg viewBox="0 0 16 16"><path d="M8 0l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="currentColor"/></svg></a>
+    <a href="tel:+18257776072" tabindex="-1">Call us for a free estimate 825-777-6072 <svg viewBox="0 0 16 16"><path d="M8 0l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="currentColor"/></svg> Call us for a free estimate 825-777-6072 <svg viewBox="0 0 16 16"><path d="M8 0l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="currentColor"/></svg> Call us for a free estimate 825-777-6072 <svg viewBox="0 0 16 16"><path d="M8 0l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="currentColor"/></svg> Call us for a free estimate 825-777-6072 <svg viewBox="0 0 16 16"><path d="M8 0l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="currentColor"/></svg></a>
+  </div>
+</div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="https://www.riccardoscarpetcleaning.ca"><img src="images/logo.svg" alt="Riccardo’s Carpet Cleaning Ltd" width="298" height="64"></a>
+    <ul class="links" id="links">
+      <li><a href="https://www.riccardoscarpetcleaning.ca" aria-current="page">Main</a></li>
+      <li><a href="https://www.riccardoscarpetcleaning.ca/services-3">Services</a></li>
+      <li><a href="https://www.riccardoscarpetcleaning.ca/general-1">Gallery</a></li>
+      <li><a href="https://www.riccardoscarpetcleaning.ca/contact">Contact</a></li>
+      <li><a href="https://www.riccardoscarpetcleaning.ca/about-1">About</a></li>
+      <li><a href="https://www.riccardoscarpetcleaning.ca/blog">Blog</a></li>
+    </ul>
+    <a class="btn btn-blue" href="tel:+18257776072"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>825-777-6072</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="links"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-txt">
+      <div class="kicker hero-in"><i aria-hidden="true"><b></b><b></b><b></b></i>Family owned and operated in Edmonton, AB</div>
+      <h1 class="hero-in d2"><span>Riccardo’s</span><span class="l2">Carpet Cleaning</span></h1>
+      <p class="lead hero-in d3">Serving Edmonton, AB and surrounding areas with over 15 years of experience.</p>
+      <div class="ctas hero-in d4">
+        <a class="btn btn-blue" href="tel:+18257776072"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call for a free estimate</a>
+        <a class="btn btn-line" href="https://www.riccardoscarpetcleaning.ca/contact">Get a quote</a>
+      </div>
+    </div>
+
+    <div class="frame">
+      <div class="photo">
+        <img src="images/carpet-cleaning-wand.webp" alt="Riccardo’s technician steam cleaning a bedroom carpet, leaving clean lanes" width="675" height="765" fetchpriority="high">
+        <div class="dirt" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+      </div>
+      <div class="lanes-bar" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+      <div class="years"><strong>15+ years</strong><span>Edmonton and area</span></div>
+      <a class="sticker" href="tel:+18257776072"><span><strong>10%</strong><small>off seniors and veterans</small></span></a>
+    </div>
+
+    <div class="pillars hero-in d4">
+        <div class="pillar">
+          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><circle cx="16" cy="10" r="5"/><path d="M6 28c1-6 5-9 10-9s9 3 10 9"/><path d="M12 19l4 5 4-5"/></svg>
+          <h3>Professional Staff</h3>
+          <p>Our team includes technicians and trained personnel</p>
+        </div>
+        <div class="pillar">
+          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 25C7 13 15 6 27 5c0 13-7 20-18 20"/><path d="M5 28c5-7 10-11 16-15"/></svg>
+          <h3>Eco-Friendliness</h3>
+          <p>Friendly cleaning products that are safe for humans and pets</p>
+        </div>
+        <div class="pillar">
+          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 16V5h11l13 13-11 11z"/><circle cx="10" cy="11" r="2"/></svg>
+          <h3>Fair Prices</h3>
+          <p>Our prices are reasonable and fair</p>
+        </div>
+      </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2>Our services</h2>
+      <div>
+        <p>At Riccardo’s Carpet Cleaning, we take pride in rejuvenating your carpets and upholstery to their former glory, bringing life back to your home or office.</p>
+        <a class="more" href="https://www.riccardoscarpetcleaning.ca/services-3">See all services</a>
+      </div>
+    </div>
+
+    <div class="book">
+      <article class="swatch rv">
+        <span class="hole" aria-hidden="true"></span>
+        <div class="tex"><img src="images/carpet-cleaning-wand.webp" alt="" loading="lazy" style="object-position:50% 70%"></div>
+        <div class="body"><h3>Carpet Cleaning</h3><p>Cutting-edge technology and eco-friendly solutions remove dirt, stains and odours, with care for each carpet type.</p></div>
+      </article>
+      <article class="swatch rv">
+        <span class="hole" aria-hidden="true"></span>
+        <div class="tex t-stain" data-img="stain-removal"><div class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M24 6s12 13 12 22a12 12 0 0 1-24 0C12 19 24 6 24 6z"/><path d="M18 30a6 6 0 0 0 6 6"/></svg></div></div>
+        <div class="body"><h3>Stain Removal</h3><p>No stain is too stubborn, including red wine, coffee, pet accidents and more.</p></div>
+      </article>
+      <article class="swatch rv">
+        <span class="hole" aria-hidden="true"></span>
+        <div class="tex t-uph" data-img="upholstery-cleaning"><div class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M10 22v-6a5 5 0 0 1 5-5h18a5 5 0 0 1 5 5v6"/><path d="M6 24a4 4 0 0 1 8 0v4h20v-4a4 4 0 0 1 8 0v12H6z"/><path d="M10 36v4M38 36v4"/></svg></div></div>
+        <div class="body"><h3>Upholstery Cleaning</h3><p>Restoring the beauty and freshness of your furniture, from your favourite sofa to an antique chair.</p></div>
+      </article>
+      <article class="swatch rv">
+        <span class="hole" aria-hidden="true"></span>
+        <div class="tex"><img src="images/area-rug.webp" alt="" loading="lazy" style="object-position:60% 60%"></div>
+        <div class="body"><h3>Area Rug Cleaning</h3><p>Trust us to preserve the beauty and longevity of your cherished area rugs.</p></div>
+      </article>
+      <article class="swatch rv">
+        <span class="hole" aria-hidden="true"></span>
+        <div class="tex t-pet" data-img="pet-friendly-cleaning"><div class="ico"><svg viewBox="0 0 48 48" fill="currentColor"><ellipse cx="14" cy="20" rx="4" ry="5.5"/><ellipse cx="34" cy="20" rx="4" ry="5.5"/><ellipse cx="20" cy="11" rx="3.6" ry="5"/><ellipse cx="28" cy="11" rx="3.6" ry="5"/><path d="M24 24c-6 0-11 8-11 12 0 3 3 4 5 3s4-1 6-1 4 0 6 1 5 0 5-3c0-4-5-12-11-12z"/></svg></div></div>
+        <div class="body"><h3>Pet-Friendly Cleaning</h3><p>Solutions that keep your home clean and safe for both you and your furry friends.</p></div>
+      </article>
+      <article class="swatch rv">
+        <span class="hole" aria-hidden="true"></span>
+        <div class="tex t-odor" data-img="odor-elimination"><div class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M14 40c-4-5 4-8 0-14s4-9 0-14"/><path d="M24 40c-4-5 4-8 0-14s4-9 0-14"/><path d="M34 40c-4-5 4-8 0-14s4-9 0-14"/></svg></div></div>
+        <div class="body"><h3>Odour Elimination</h3><p>Deodorizing techniques that neutralize unpleasant odours and leave your space smelling fresh.</p></div>
+      </article>
+      <article class="swatch rv">
+        <span class="hole" aria-hidden="true"></span>
+        <div class="tex t-com" data-img="residential-commercial"><div class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 40V22l12-9 12 9v18z"/><path d="M28 40V8h16v32"/><path d="M13 40v-9h6v9M33 15h6M33 22h6M33 29h6"/></svg></div></div>
+        <div class="body"><h3>Residential and Commercial</h3><p>For homeowners, business owners and property managers, big or small.</p></div>
+      </article>
+      <article class="swatch rv">
+        <span class="hole" aria-hidden="true"></span>
+        <div class="tex t-other" data-img="other-services"><div class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="6" y="18" width="36" height="14" rx="3"/><path d="M10 18v-6h28v6M10 32v6M38 32v6M6 25h36"/></svg></div></div>
+        <div class="body"><h3>Other Services</h3><p>Mattress steam cleaning, upholstered headboards, hardwood, laminate, vinyl, tile and grout cleaning.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <figure class="rug rv" style="margin:0">
+      <img src="images/area-rug.webp" alt="Freshly cleaned light grey shag area rug in a living room" loading="lazy" width="1600" height="1067">
+      <figcaption>Family owned and operated, serving Edmonton for over 15 years</figcaption>
+    </figure>
+    <div>
+      <h2 class="rv">Why choose us?</h2>
+      <ul class="lanelist">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12.5l5 5L20 6.5"/></svg>Experienced and certified technicians</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12.5l5 5L20 6.5"/></svg>Eco-friendly and non-toxic cleaning solutions</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12.5l5 5L20 6.5"/></svg>Affordable pricing with no hidden fees</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12.5l5 5L20 6.5"/></svg>Customer satisfaction guaranteed</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12.5l5 5L20 6.5"/></svg>Locally owned and operated</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12.5l5 5L20 6.5"/></svg>Insured and licensed</li>
+      </ul>
+      <a class="btn btn-white" href="https://www.riccardoscarpetcleaning.ca/contact">Get a quote</a>
+    </div>
+  </div>
+</section>
+
+<section class="promise">
+  <div class="wrap">
+    <h2 class="rv">What you can expect from us</h2>
+    <div class="prom-grid">
+      <div class="prom rv"><h3>Eco-friendly solutions</h3><p>Our cleaning products are safe for your family, your pets and the planet.</p></div>
+      <div class="prom rv"><h3>Flexible scheduling</h3><p>Flexible appointment options make it easy to get your carpets and upholstery cleaned at a convenient time.</p></div>
+      <div class="prom rv"><h3>Free estimates</h3><p>Free, no-obligation estimates, so you know what to expect before we begin any work.</p></div>
+      <div class="prom rv"><h3>Satisfaction guarantee</h3><p>Your satisfaction is our priority. If you’re not happy with our service, we’ll make it right.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="offer">
+  <div class="wrap">
+    <div class="offer-card rv">
+      <h2>10% off for seniors and veterans</h2>
+      <p>Call us now and ask about the discount when you book your carpet or upholstery cleaning.</p>
+      <a class="btn btn-white" href="tel:+18257776072"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call us now!</a>
+    </div>
+    <div class="badge rv">
+      <img src="images/cbrb-2023-verified.webp" alt="2023 CBRB Best Businesses in Canada verified badge for Riccardo’s Steam Carpet and Upholstery Cleaning" width="440" height="440" loading="lazy">
+      <p>2023 Best Businesses in Canada, verified</p>
+    </div>
+  </div>
+</section>
+
+<section class="call" id="contact">
+  <div class="bg" aria-hidden="true"></div>
+  <svg class="wisps" viewBox="0 0 1200 500" preserveAspectRatio="none" aria-hidden="true"><path d="M80 520C40 420 140 360 90 260S120 80 80 -20"/><path d="M1120 520c40-100-60-160-10-260s-30-180 10-280"/><path d="M240 520c-30-80 60-130 20-210"/><path d="M960 520c30-80-60-130-20-210"/></svg>
+  <div class="wrap">
+    <h2 class="rv">Call us for a free estimate</h2>
+    <a class="bignum rv" href="tel:+18257776072">825-777-6072</a>
+    <div class="meta rv">
+      <a href="mailto:sales@riccardoscarpetcleaning.ca"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>sales@riccardoscarpetcleaning.ca</a>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-7.5 8-13a8 8 0 0 0-16 0c0 5.5 8 13 8 13z"/><circle cx="12" cy="9" r="3"/></svg>2060 Tanner Wynd, Edmonton AB, Canada</span>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <img src="images/logo-white.svg" alt="Riccardo’s Carpet Cleaning Ltd" width="298" height="64">
+      <p>Family owned and operated. Serving Edmonton, AB and surrounding areas with over 15 years of experience.</p>
+      <div class="social">
+        <a href="https://facebook.com/RICCARDOScarpetcleaning" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6.5c0-.8.2-1.3 1.4-1.3H17V2.1C16.6 2 15.6 2 14.5 2 12 2 10.4 3.5 10.4 6.2V8H8v3.4h2.4V22H14V11.4h2.7L17 8z"/></svg></a>
+        <a href="https://twitter.com/CarpetRiccardos" aria-label="X (Twitter)" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.3L5.3 21H2.2l7.2-8.3L2 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></svg></a>
+        <a href="https://www.instagram.com/riccardosltd/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+        <a href="https://business.google.com/v/riccardos-carpet-cleaning-ltd/055922850914007477/1aa0/_" aria-label="Google Business Profile" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 12.2c0-.7-.1-1.4-.2-2H12v3.9h5.4a4.6 4.6 0 0 1-2 3v2.5h3.2c1.9-1.8 3-4.4 3-7.4zM12 22c2.7 0 5-.9 6.6-2.4l-3.2-2.5c-.9.6-2 1-3.4 1-2.6 0-4.8-1.8-5.6-4.1H3.1v2.6A10 10 0 0 0 12 22zM6.4 14a6 6 0 0 1 0-3.9V7.5H3.1a10 10 0 0 0 0 9zM12 6c1.5 0 2.8.5 3.8 1.5l2.9-2.9A10 10 0 0 0 3.1 7.5l3.3 2.6C7.2 7.8 9.4 6 12 6z"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4>Pages</h4>
+      <ul>
+        <li><a href="https://www.riccardoscarpetcleaning.ca">Main</a></li>
+        <li><a href="https://www.riccardoscarpetcleaning.ca/services-3">Services</a></li>
+        <li><a href="https://www.riccardoscarpetcleaning.ca/general-1">Gallery</a></li>
+        <li><a href="https://www.riccardoscarpetcleaning.ca/about-1">About</a></li>
+        <li><a href="https://www.riccardoscarpetcleaning.ca/blog">Blog</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li>Carpet Cleaning</li>
+        <li>Upholstery Cleaning</li>
+        <li>Area Rug Cleaning</li>
+        <li>Stain Removal</li>
+        <li>Odour Elimination</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+18257776072">825-777-6072</a></li>
+        <li><a href="mailto:sales@riccardoscarpetcleaning.ca">sales@riccardoscarpetcleaning.ca</a></li>
+        <li>2060 Tanner Wynd<br>Edmonton AB, Canada</li>
+        <li><a href="https://www.riccardoscarpetcleaning.ca/contact">Get a quote</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="legal">
+    <div class="wrap">
+      <span>© 2026 Riccardos Carpet Cleaning Ltd. All rights reserved.</span>
+      <span>Design by <a href="https://cleaningdigital.ca/" target="_blank" rel="noopener">Cleaning Digital</a>.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-blue" href="tel:+18257776072">Call now</a>
+  <a class="btn btn-line" href="https://www.riccardoscarpetcleaning.ca/contact">Get a quote</a>
+</div>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav'),b=document.getElementById('burger');
+  b.addEventListener('click',function(){var o=nav.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+  var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.14});
+  els.forEach(function(e,i){e.style.transitionDelay=(e.closest('.book')?(i%4)*0.08:0)+'s';io.observe(e)});
+  var why=document.getElementById('why');
+  var io2=new IntersectionObserver(function(en){if(en[0].isIntersecting){why.classList.add('seen');io2.disconnect()}},{threshold:.35});
+  io2.observe(why);
+})();
+</script>
+</body>
+</html>
